@@ -1,0 +1,4 @@
+1 "Accidente" "" "5" "1651" "Hola"
+1 "Congestion" "Javier Prado" "2" "1309" "Congestion ligera"
+1 "Accidente" "La Molina" "4" "1798" "Choque multiple"
+1 "Accidente" "La molina" "4" "1309" "Choque Multiple"
