@@ -1,50 +1,50 @@
-1 "Lima" "San Isidro" 5.2
-2 "San Isidro" "Miraflores" 3.8
-3 "Lima" "Miraflores" 8.5
-4 "Santiago de Surco" "La Molina" 6.1
-5 "San Borja" "Santiago de Surco" 4.5
-6 "Miraflores" "Barranco" 2.9
-7 "Barranco" "Chorrillos" 3.4
-8 "San Miguel" "Magdalena del Mar" 2.1
-9 "Pueblo Libre" "Jesus Maria" 2.5
-10 "Lince" "San Isidro" 3.0
-11 "La Molina" "Ate Vitarte" 5.8
-12 "San Martin de Porres" "Los Olivos" 4.2
-13 "Comas" "Los Olivos" 5.0
-14 "Bellavista" "Callao" 3.6
-15 "San Miguel" "Callao" 6.4
-16 "San Borja" "San Isidro" 3.2
-17 "Surquillo" "Miraflores" 1.8
-18 "Jesus Maria" "San Isidro" 3.5
-19 "Ate Vitarte" "Santa Anita" 4.0
-20 "Lima" "Rimac" 2.8
-21 "Chorrillos" "Villa El Salvador" 7.5
-22 "Villa El Salvador" "Lurin" 10.2
-23 "San Juan de Miraflores" "Santiago de Surco" 4.8
-24 "Villa Maria del Triunfo" "San Juan de Miraflores" 3.9
-25 "San Juan de Lurigancho" "Lima" 11.5
-26 "El Agustino" "Santa Anita" 3.3
-27 "La Victoria" "San Borja" 4.1
-28 "Brena" "Pueblo Libre" 2.0
-29 "Independencia" "San Martin de Porres" 3.1
-30 "Puente Piedra" "Carabayllo" 6.8
-31 "Carabayllo" "Comas" 7.4
-32 "Ventanilla" "Callao" 14.5
-33 "La Punta" "Callao" 2.7
-34 "Carmen de La Legua" "Bellavista" 1.9
-35 "Magdalena del Mar" "Miraflores" 4.3
-36 "Surquillo" "San Borja" 2.6
-37 "Ate Vitarte" "La Victoria" 8.2
-38 "Santa Anita" "San Luis" 3.7
-39 "San Luis" "San Borja" 2.2
-40 "Rimac" "Independencia" 3.8
-41 "San Martin de Porres" "San Miguel" 8.9
-42 "Los Olivos" "Independencia" 2.4
-43 "Puente Piedra" "Los Olivos" 9.1
-44 "Ancon" "Puente Piedra" 18.3
-45 "Pachacamac" "Lurin" 8.7
-46 "Cieneguilla" "La Molina" 15.1
-47 "Chorrillos" "Barranco" 3.1
-48 "San Juan de Lurigancho" "El Agustino" 6.5
-49 "Lima" "La Victoria" 3.4
-50 "Lince" "Jesus Maria" 1.7
+1 "Chorrillos" "San Isidro" 13.9
+2 "Jesus Maria" "Chorrillos" 11
+3 "Jesus Maria" "La Molina" 15.6
+4 "Santiago de Surco" "La Molina" 15
+5 "Lima" "Santiago de Surco" 7.3
+6 "La Victoria" "Santiago de Surco" 5
+7 "Lima" "Jesus Maria" 5.2
+8 "San Isidro" "Barranco" 17.7
+9 "La Victoria" "Jesus Maria" 15.9
+10 "La Victoria" "Lima" 13.1
+11 "Chorrillos" "Santiago de Surco" 9.6
+12 "San Isidro" "Santiago de Surco" 17.6
+13 "Chorrillos" "Lima" 3.4
+14 "Lima" "Jesus Maria" 8.7
+15 "San Isidro" "Chorrillos" 13.3
+16 "Jesus Maria" "Miraflores" 18.3
+17 "San Isidro" "San Borja" 18.3
+18 "Lima" "La Victoria" 16.3
+19 "Santiago de Surco" "La Molina" 16.8
+20 "Santiago de Surco" "Lima" 15.4
+21 "Lima" "La Molina" 11.3
+22 "Miraflores" "Santiago de Surco" 10.5
+23 "San Borja" "Chorrillos" 10.5
+24 "Santiago de Surco" "Chorrillos" 11.7
+25 "Barranco" "San Isidro" 2.1
+26 "Jesus Maria" "La Molina" 15.4
+27 "Santiago de Surco" "Chorrillos" 3.2
+28 "San Borja" "Miraflores" 1.5
+29 "San Isidro" "Lima" 10
+30 "Barranco" "Miraflores" 9.1
+31 "La Victoria" "Miraflores" 10.9
+32 "Jesus Maria" "San Isidro" 9.8
+33 "Jesus Maria" "La Victoria" 2.9
+34 "La Molina" "San Borja" 6.7
+35 "Lima" "Chorrillos" 4.5
+36 "Barranco" "Miraflores" 6.8
+37 "Barranco" "San Borja" 13.9
+38 "Miraflores" "San Isidro" 9.7
+39 "San Borja" "Lima" 15.6
+40 "Lima" "La Victoria" 7.9
+41 "San Borja" "Jesus Maria" 17.7
+42 "Jesus Maria" "La Victoria" 4.4
+43 "Chorrillos" "Santiago de Surco" 7.2
+44 "Jesus Maria" "Lima" 12.5
+45 "Lima" "Jesus Maria" 9.9
+46 "San Borja" "Jesus Maria" 16.5
+47 "San Borja" "San Isidro" 18.8
+48 "Lima" "San Borja" 18
+49 "La Victoria" "Jesus Maria" 16.2
+50 "Chorrillos" "Santiago de Surco" 18

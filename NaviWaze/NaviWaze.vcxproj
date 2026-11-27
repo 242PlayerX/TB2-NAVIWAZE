@@ -126,10 +126,14 @@
     <ResourceCompile Include="app.rc" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="AVL.h" />
+    <ClInclude Include="BusquedaBinaria.h" />
+    <ClInclude Include="CGrafo.h" />
     <ClInclude Include="ColaGenerica.h" />
     <ClInclude Include="EstimacionTiempo.h" />
     <ClInclude Include="FiltroHistorial.h" />
     <ClInclude Include="FuncionesConsola.h" />
+    <ClInclude Include="GeneradorDataset.h" />
     <ClInclude Include="GestorComentarios.h" />
     <ClInclude Include="GestorHistorial.h" />
     <ClInclude Include="GestorNavegacion.h" />
@@ -140,6 +144,7 @@
     <ClInclude Include="GestorRutasAlternativas.h" />
     <ClInclude Include="GestorUsuarios.h" />
     <ClInclude Include="ListaPuntosInteres.h" />
+    <ClInclude Include="OrdenamientoAvanzado.h" />
     <ClInclude Include="PuntoInteres.h" />
     <ClInclude Include="RegistroHistorial.h" />
     <ClInclude Include="ReporteTrafico.h" />

@@ -30,6 +30,9 @@ int main() {
         cout << "       |  4. Ordenar rutas por tiempo      |\n";
         cout << "       |  5. Busqueda de rutas             |\n";
         cout << "       |  6. Historial de trafico          |\n";
+        cout << "       |  7. Mapa GPS y ruta optima        |\n";
+        cout << "       |  8. Directorio rapido (AVL)       |\n";
+        cout << "       |  9. Simulacion y filtros de rutas |\n";
         cout << "       |  0. Salir                         |\n";
         cout << "       |                                   |\n";
         cout << "       |               ______              |\n";
@@ -79,6 +82,24 @@ int main() {
         case 6:
 
             gestorNav.verHistorialTraficoMenu();
+
+            break;
+
+        case 7:
+
+            gestorNav.menuRedVialGrafo();
+
+            break;
+
+        case 8:
+
+            gestorNav.menuArbolesAVL();
+
+            break;
+
+        case 9:
+
+            gestorNav.menuOrdenamientoAvanzadoYDataset();
 
             break;
 
